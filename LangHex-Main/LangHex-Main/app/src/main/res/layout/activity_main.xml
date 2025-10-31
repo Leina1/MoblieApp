@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:backgroundTint="@null"
+        tools:context=".View.MainActivity">
+
+        <FrameLayout
+            android:id="@+id/mainFrame"
+            android:layout_width="match_parent"
+            android:layout_weight="1"
+            android:layout_height="match_parent"
+            tools:ignore="MissingConstraints">
+        </FrameLayout>
+            <com.google.android.material.bottomnavigation.BottomNavigationView
+                android:id="@+id/btnNav"
+                style="@style/Widget.MaterialComponents.BottomNavigationView.PrimarySurface"
+                android:layout_width="match_parent"
+                android:layout_height="72dp"
+                android:layout_gravity="bottom"
+                android:background="#FF4F52"
+                app:itemIconSize="35dp"
+                app:itemIconTint="@color/white"
+                app:itemPaddingTop="15dp"
+                app:itemTextColor="@color/white"
+                app:menu="@menu/menu"
+                tools:ignore="InvalidID,MissingConstraints" />
+
+
+
+    </LinearLayout>

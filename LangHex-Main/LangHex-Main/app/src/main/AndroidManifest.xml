@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/logo_start"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/logo_start"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.LangHexx"
+        tools:targetApi="31">
+        <activity
+            android:name=".View.InternalSpeakingPronunciationTopic"
+            android:exported="false" />
+        <activity
+            android:name=".View.ChooseSpeakingLearningMethod"
+            android:exported="false" />
+        <activity
+            android:name=".View.ForumPostActivity"
+            android:exported="false" />
+        <activity
+            android:name=".View.CreatePostActivity"
+            android:exported="false" />
+        <activity
+            android:name=".View.EditedVersionActivity"
+            android:exported="false" />
+        <activity
+            android:name=".View.Writing_Topic_Exercise_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".View.ChooseTopicWritingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".View.ChooseSpeakingPronunciationTopicActivity"
+            android:exported="false" />
+        <activity
+            android:name=".View.InternalWritingTopic"
+            android:exported="false"
+            android:windowSoftInputMode="stateHidden" />
+        <activity
+            android:name=".View.Reading_Topic_Exercise_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".View.ChooseTopicReadingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".View.ChooseTopicListeningActivity"
+            android:exported="false" />
+        <activity
+            android:name=".View.Listening_Topic_Exercise_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".View.InternalReadingTopic"
+            android:exported="false" />
+        <activity
+            android:name=".View.InternalListeningTopic"
+            android:exported="false" />
+        <activity
+            android:name=".View.InternalSpeakingGrammarTopic"
+            android:exported="false" />
+        <activity
+            android:name=".View.ChooseSpeakingGrammarTopicActivity"
+            android:exported="false" />
+        <activity
+            android:name=".View.ReviewActivity"
+            android:exported="false" />
+        <activity
+            android:name=".View.VstepActivity"
+            android:exported="false" />
+        <activity
+            android:name=".View.LeaderboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".View.SpeakingPracticeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".View.ListeningPracticeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".View.LearningTypeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".View.ForumActivity"
+            android:configChanges="locale|layoutDirection"
+            android:exported="false" />
+        <activity
+            android:name=".View.ProfileDetail"
+            android:exported="false" />
+        <activity
+            android:name=".View.MainActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustPan" />
+        <activity
+            android:name=".View.LoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".View.StartActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
