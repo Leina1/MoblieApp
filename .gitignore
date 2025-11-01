@@ -1,0 +1,99 @@
+# ========================================
+# REACT NATIVE / EXPO
+# ========================================
+node_modules/
+npm-debug.log
+yarn-error.log
+yarn.lock
+package-lock.json
+
+# ========================================
+# ENVIRONMENT VARIABLES (QUAN TRỌNG!)
+# ========================================
+.env
+.env.local
+.env.development
+.env.production
+.env.staging
+
+# ========================================
+# ANDROID
+# ========================================
+android/app/build/
+android/.gradle/
+android/local.properties
+android/app/release/
+android/app/debug/
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# ========================================
+# iOS
+# ========================================
+ios/Pods/
+ios/build/
+ios/.xcode.env.local
+*.ipa
+*.dSYM.zip
+*.xcuserstate
+*.xcworkspace
+ios/Podfile.lock
+
+# ========================================
+# EXPO
+# ========================================
+.expo/
+.expo-shared/
+dist/
+web-build/
+
+# ========================================
+# METRO BUNDLER
+# ========================================
+.metro-health-check*
+.metro/
+
+# ========================================
+# TESTING
+# ========================================
+coverage/
+.jest/
+
+# ========================================
+# IDE
+# ========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+.DS_Store
+Thumbs.db
+
+# ========================================
+# LOGS
+# ========================================
+*.log
+logs/
+
+# ========================================
+# TEMPORARY FILES
+# ========================================
+*.tmp
+*.temp
+.cache/
+
+# ========================================
+# FIREBASE
+# ========================================
+# Giữ google-services.json cho Android (cần cho build)
+# ios/GoogleService-Info.plist (cần cho build)
+
+# ========================================
+# SENSITIVE DATA
+# ========================================
+local.properties
+credentials.json
+secrets.json
